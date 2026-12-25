@@ -3,13 +3,15 @@
 
 Приложение для macOS и Windows, которое помогает выбрать системный операторский профиль отдельно для каждой SIM или eSIM iPhone. Python и необходимые зависимости включены в сборки.
 
+Работает с iOS по 27.2.1.
+
 ## Скачать
 
 | Платформа | Архив |
 | --- | --- |
-| Mac Apple Silicon, macOS 14+ | [Carrier_1.0.4.zip](https://github.com/dorian6996/iOS-Carrier-Switch/releases/download/v1.0.4/Carrier_1.0.4.zip) |
-| Mac Intel, macOS 13+ | [Carrier-Intel_1.0.4.zip](https://github.com/dorian6996/iOS-Carrier-Switch/releases/download/v1.0.4/Carrier-Intel_1.0.4.zip) |
-| Windows 10/11 x64 | [Carrier-Windows_1.0.4.zip](https://github.com/dorian6996/iOS-Carrier-Switch/releases/download/v1.0.4/Carrier-Windows_1.0.4.zip) |
+| Mac Apple Silicon, macOS 14+ | [Carrier_2.0.0.zip](https://github.com/dorian6996/iOS-Carrier-Switch/releases/download/v2.0.0/Carrier_2.0.0.zip) |
+| Mac Intel, macOS 13+ | [Carrier-Intel_2.0.0.zip](https://github.com/dorian6996/iOS-Carrier-Switch/releases/download/v2.0.0/Carrier-Intel_2.0.0.zip) |
+| Windows 10/11 x64 | [Carrier-Windows_2.0.0.zip](https://github.com/dorian6996/iOS-Carrier-Switch/releases/download/v2.0.0/Carrier-Windows_2.0.0.zip) |
 
 ## Установка и запуск
 
